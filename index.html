@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Complaint Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Complaint Management System</h1>
+
+<h2>Submit Complaint</h2>
+
+<form action="http://127.0.0.1:8080/add" method="get">
+    <input type="number" name="id" placeholder="ID"><br><br>
+    <input type="text" name="desc" placeholder="Description"><br><br>
+    <input type="text" name="cat" placeholder="Category"><br><br>
+    <button type="submit">Submit</button>
+</form>
+
+<hr>
+
+<h2>View Complaints</h2>
+
+<form action="http://127.0.0.1:8080/view" method="get">
+    <button type="submit">View</button>
+</form>
+
+<hr>
+
+<h2>Update Status (Admin)</h2>
+
+<form action="http://127.0.0.1:8080/update" method="get">
+    <input type="number" name="id" placeholder="Complaint ID"><br><br>
+    <input type="text" name="status" placeholder="New Status"><br><br>
+    <button type="submit">Update</button>
+</form>
+
+</body>
+</html>
